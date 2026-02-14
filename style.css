@@ -1,0 +1,42 @@
+body{
+background:#ffd6e5;
+text-align:center;
+font-family:Arial;
+overflow:hidden;
+}
+
+#main{display:none;}
+
+.card{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:25px;
+box-shadow:0 0 20px pink;
+}
+
+button{
+padding:15px;
+border-radius:30px;
+border:none;
+margin:10px;
+font-size:18px;
+background:pink;
+}
+
+.heart,.balloon,.rose{
+position:fixed;
+font-size:25px;
+animation:float 5s linear;
+}
+
+@keyframes float{
+0%{bottom:-10%;}
+100%{bottom:110%;}
+}
+
+#gallery img{
+width:100px;
+margin:10px;
+border-radius:15px;
+}
